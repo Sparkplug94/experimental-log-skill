@@ -1,0 +1,3 @@
+interface:
+  display_name: "Experimental Log"
+  short_description: "Set up and maintain a searchable experiment log"
